@@ -1,75 +1,75 @@
 {
  "week": 14,
- "final": false,
+ "final": true,
  "matchups": [
   [
    {
     "id": "0012",
-    "score": 4.85
+    "score": 129.72
    },
    {
     "id": "0003",
-    "score": 0
+    "score": 126.81
    }
   ],
   [
    {
     "id": "0011",
-    "score": 11.95
+    "score": 97.3
    },
    {
     "id": "0004",
-    "score": 15.65
+    "score": 140.19
    }
   ],
   [
    {
     "id": "0010",
-    "score": 16.9
+    "score": 196.61
    },
    {
     "id": "0006",
-    "score": 0
+    "score": 136.66
    }
   ],
   [
    {
     "id": "0001",
-    "score": 0
+    "score": 133.92
    },
    {
     "id": "0008",
-    "score": 9.95
+    "score": 99.32
    }
   ],
   [
    {
     "id": "0009",
-    "score": 25.64
+    "score": 115.36
    },
    {
     "id": "0002",
-    "score": 0
+    "score": 135.72
    }
   ],
   [
    {
     "id": "0013",
-    "score": 0
+    "score": 108.69
    },
    {
     "id": "0005",
-    "score": 13.55
+    "score": 133.77
    }
   ],
   [
    {
     "id": "0007",
-    "score": 6.24
+    "score": 118.97
    },
    {
     "id": "AVG",
-    "score": 8.06
+    "score": 128.7
    }
   ]
  ]
