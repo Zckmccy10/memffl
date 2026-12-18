@@ -4,7 +4,7 @@
  "name": "2026 Memphis Fantasy Football League",
  "startWeek": 1,
  "endWeek": 18,
- "lastRegularSeasonWeek": 14,
+ "lastRegularSeasonWeek": 15,
  "divisions": {
   "00": "Century",
   "01": "Capitol"
